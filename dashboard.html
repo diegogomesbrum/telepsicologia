@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Painel - Clínica R&B</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="logo.svg" alt="Logo Clínica R&B" style="height: 40px;"></a>
+        </div>
+        <nav><a href="index.html" class="btn-login">Sair</a></nav>
+    </header>
+
+    <main class="dashboard">
+        <h2>Bem-vindo(a), [Nome do Paciente]!</h2>
+        
+        <div class="dashboard-card action-card">
+            <h3>Sua próxima sessão está pronta.</h3>
+            <p>Clique no botão abaixo para se conectar com seu psicólogo.</p>
+            <button class="btn-start-call" onclick="iniciarChamada()">▶ Iniciar Consulta Agora</button>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Minhas Consultas</h3>
+            <ul id="consultation-history">
+                <!-- O Histórico seria preenchido dinamicamente pelo Back-end -->
+                <li>
+                    <span class="date">20/03/2026</span> - 
+                    <span class="doctor">Dr. Ricardo Bastos</span> - 
+                    <span class="status-completed">Realizada</span>
+                </li>
+                <li>
+                    <span class="date">13/03/2026</span> - 
+                    <span class="doctor">Dr. Ricardo Bastos</span> - 
+                    <span class="status-completed">Realizada</span>
+                </li>
+                 <li>
+                    <span class="date">06/03/2026</span> - 
+                    <span class="doctor">Dra. Beatriz Martins</span> - 
+                    <span class="status-missed">Não compareceu</span>
+                </li>
+            </ul>
+        </div>
+    </main>
+
+    <script>
+        function iniciarChamada() {
+            // Esta função irá redirecionar o usuário para a API de vídeo.
+            // O link da sala seria único por sessão e gerado pelo back-end.
+            alert("Redirecionando para a sala de videochamada segura...");
+            window.open('https://meet.jit.si/ClinicaRB-Sessao-12345', '_blank');
+        }
+    </script>
+</body>
+</html>
